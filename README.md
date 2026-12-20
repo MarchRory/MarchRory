@@ -7,6 +7,10 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarchRory" />
 </div>
 
+<div>
+  email: marchrory92@gmail.com
+</div>
+
 <!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
