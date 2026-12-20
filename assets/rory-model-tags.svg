@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="36" viewBox="0 0 228 36" role="img" aria-labelledby="title">
+  <title id="title">GPT and Gemini</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
+      .gemini { animation-delay: .65s; }
+      @keyframes pulse { 0%, 75%, 100% { opacity: 1; transform: scale(1); } 42% { opacity: .55; transform: scale(.82); } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="gem" x2="100%" y2="100%">
+      <stop stop-color="#77CBFF"/><stop offset=".55" stop-color="#A6A4FF"/><stop offset="1" stop-color="#FDA7DC"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="99" height="35" rx="10" fill="#111C23" stroke="#355B57"/>
+  <rect x="108.5" y=".5" width="119" height="35" rx="10" fill="#181A2D" stroke="#57517F"/>
+  <g class="pulse" fill="none" stroke="#7EE5C3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m14 14 4 4-4 4m8 0h7"/>
+    <rect x="10" y="9" width="23" height="18" rx="5" opacity=".48"/>
+  </g>
+  <path class="pulse gemini" d="M128 7c1.2 6.5 4.5 9.8 11 11-6.5 1.2-9.8 4.5-11 11-1.2-6.5-4.5-9.8-11-11 6.5-1.2 9.8-4.5 11-11z" fill="url(#gem)"/>
+  <g fill="#F3F6FF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="650">
+    <text x="42" y="23">GPT</text>
+    <text x="148" y="23">Gemini</text>
+  </g>
+</svg>
