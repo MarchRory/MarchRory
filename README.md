@@ -1,84 +1,33 @@
-### <div align="center">I'm LiuShi21, a student of SWPU, a member of XDZN</div>  
-<div align="center" style="color:skyblue;"><h3>Be Better~<h3></div>  
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=MarchRory.MarchRory" alt="visitors"/> 
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarchRory" />
-</div>
+# Hi, I'm Rory 👋
 
-<div>
-  email: marchrory92@gmail.com
-</div>
+![Rory's field notes: from interfaces to agents.](./assets/rory-field-notes.svg)
 
-<!--
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
-  <img width="100%" alt="github-snake" src="./assets/github-snake.svg" />
-</picture>
--->
+我从前端工程出发，现在在探索怎么把 AI Agent 做进真实产品。比起让模型把话说得漂亮，我更关心三件事：**任务能不能接着做、过程能不能看清、结果能不能验。**
 
-## Internship Experience
-<div align="center">
-  <div style="display: flex; flex-direction: column; align-items: center;">
-    <div><strong>百度 - MEG - 汽车研发部</strong>, 北京, 【2024.1.03 ~ 2024.3.29】</div>
-    <div><strong>美团 - CLC - 到综技术部</strong>, 上海, 【2024.6.19 ~ 2024.9.20】</div>
-  </div>
-</div>
+`TypeScript` · `React` · `Vite` · `Agent Tooling`
 
-## Full Time Job
-<div align="center">
-  <div style="display: flex; flex-direction: column; align-items: center;">
-    <div><strong>美团 - CLC - 基础研发平台</strong>, 北京, 【2025.6.27 ~ 至今】</div>
-  </div>
-</div>
+## 公开项目 / Selected work
 
-## Skills   
-<div align="center">
-  <img loading="lazy" alt-"html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="50" title="html">
-  <img loading="lazy" alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="50" title="css">
-  <img loading="lazy" alt="javascript" src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="50" title="javascript">
-  <img loading="lazy" alt="node" src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="50" title="node">
-  <img loading="lazy" alt="vue" src="https://i.giphy.com/media/VgGthkhUvGgOit7Y9i/giphy.gif" width="50" title="vue">
-  <img loading="lazy" alt="react" src="https://i.giphy.com/media/eNAsjO55tPbgaor7ma/giphy.gif" width="50" title="react">
-  <img loading="lazy" alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="50" title="vscode">
-  <img loading="lazy" alt="github" src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="50" title="github">
-  <br/>
-  <img loading="lazy" src="https://skillicons.dev/icons?i=git,nuxtjs,tailwind,ts,vite,webpack,express,md" />
-</div>
+**01 · [Agentic Engineering Lab](https://github.com/MarchRory/liushi-aweasome-agentic-engineering)**  
+我的 Agent 工程实验仓。里面有 `liushi-harness`，用来探索如何记录任务过程、恢复状态，以及让交付结果可审查。
 
+**02 · [liushi-monitor](https://github.com/MarchRory/liushi-monitor)**  
+前端监控实验。把 Vue 3 的性能与异常采集、异步上报和分析平台串成一条完整链路。
 
-## About Me
-- 🔭 I’m currently interested in AI
-- 🌱 Interest： movies, TV dramas, nature, music, food, games, city walk and so on
-- ⚡ Real: To be what you wanna be
+**03 · [CyberLeap](https://github.com/MarchRory/CyberLeap)**  
+浏览器里的赛博朋克机甲游戏原型。公开仓库是基于 WebGL 2 的第一人称 PvE 版本。
 
-<!--
-<div style="display: flex; flex-wrap: warp; align-items: center; justify-content: center">
-  <ul>
-    <li>
-      <strong>稀土掘金:</strong><a href="https://juejin.cn/user/1711301113940711?utm_source=gold_browser_extension" target="_blank" style="color:skyblue;text-decoration:none;">&nbsp;雩风十六</a>
-    </li>
-    <li>
-      <strong>CSDN:</strong><a href="https://blog.csdn.net/liushi21?spm=1000.2115.3001.5343" target="_blank" style="color: skyblue; text-decoration:none;">&nbsp;六时二一</a>
-    </li>
-  </ul>
-</div>
+<details>
+<summary><strong>经历 / Background</strong></summary>
 
-<a href="https://github.com/MarchRory">
-  <div align="left">
-    <img 
-      loading="lazy"
-      src="https://4sdvg7tqbv.us.aircode.run/juejin?uid=1711301113940711"
-      alt="MarchRory的掘金Blog"
-      height="200px"
-    />
-</a>
--->
+- **美团 · 基础研发平台** · 北京 · 2025.06 起
+- **美团 · 到综技术部** · 上海 · 实习 · 2024.06–2024.09
+- **百度 · MEG 汽车研发部** · 北京 · 实习 · 2024.01–2024.03
+- **SWPU · XDZN 虚动智能**
 
-## Stats  
-<img loading="lazy" src="https://github-readme-stats.vercel.app/api?username=MarchRory&show_icons=true&count_private=true&hide_border=true&theme=transparent" align="left" />  
-<div align="right"><img loading="lazy" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarchRory&hide_border=true&layout=compact" align="right" /></div>  
-<br/>  
+</details>
 
+---
+
+工作之外：电影、音乐、游戏和城市散步。  
+📮 [Email me](mailto:marchrory92@gmail.com)
