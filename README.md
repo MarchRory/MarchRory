@@ -6,17 +6,6 @@
 
 `TypeScript` · `React` · `Vite` · `Agent Tooling`
 
-## 公开项目 / Selected work
-
-**01 · [Agentic Engineering Lab](https://github.com/MarchRory/liushi-aweasome-agentic-engineering)**  
-我的 Agent 工程实验仓。里面有 `liushi-harness`，用来探索如何记录任务过程、恢复状态，以及让交付结果可审查。
-
-**02 · [liushi-monitor](https://github.com/MarchRory/liushi-monitor)**  
-前端监控实验。把 Vue 3 的性能与异常采集、异步上报和分析平台串成一条完整链路。
-
-**03 · [CyberLeap](https://github.com/MarchRory/CyberLeap)**  
-浏览器里的赛博朋克机甲游戏原型。公开仓库是基于 WebGL 2 的第一人称 PvE 版本。
-
 <details>
 <summary><strong>经历 / Background</strong></summary>
 
