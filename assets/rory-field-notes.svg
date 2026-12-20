@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="238" viewBox="0 0 960 238" role="img" aria-labelledby="title desc">
   <title id="title">Rory's field notes</title>
-  <desc id="desc">From interfaces to agents, illustrated as a branching flow that returns to a verified result.</desc>
+  <desc id="desc">Rethinking workflows, illustrated as a branching flow that returns to a verified result.</desc>
   <defs>
     <linearGradient id="paper" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
       <stop stop-color="#111B2D"/><stop offset="1" stop-color="#0A101D"/>
@@ -30,8 +30,8 @@
     <text x="875" y="191" fill="#A9B9D3" font-size="12" text-anchor="middle">EVIDENCE</text>
   </g>
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.6">
-    <text x="43" y="110" fill="#F3F7FF">From interfaces</text>
-    <text x="43" y="162" fill="#A7ABFF">to agents.</text>
+    <text x="43" y="110" fill="#F3F7FF">Rethinking</text>
+    <text x="43" y="162" fill="#A7ABFF">workflows.</text>
   </g>
   <g fill="none" stroke="url(#trace)" stroke-width="2">
     <path d="M618 120H673Q686 120 686 107V91Q686 80 698 80H754Q767 80 767 92V105Q767 120 783 120H875"/>
